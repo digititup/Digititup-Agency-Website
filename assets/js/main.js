@@ -481,67 +481,35 @@ _Sent via digititup.com careers portal_`;
 
   const ventureData = {
     media: {
-      badge: '★ HIGH-RETENTION PRODUCTION',
-      badgeColor: '#ff4d4d',
-      kpi: '5M+ Organic Views',
+      badge: '★ VIDEOS', badgeColor: '#ff4d4d', kpi: '5M+ Views',
       title: 'Digititup Media',
-      desc: 'Viral investigative explainers, documentary filmmaking, and commercial narrative engines engineered for maximum watch retention.',
-      metrics: [
-        { val: '5,000,000+', lbl: 'Views' },
-        { val: '70%+', lbl: 'Avg Retention' },
-        { val: 'Zero', lbl: 'Ad Spend / CAC' }
-      ],
-      link: 'https://media.digititup.com',
-      linkText: 'Explore media.digititup.com',
-      note: 'Verified YouTube & Reel Engine',
+      desc: 'Reels, YouTube videos and ads that people stop scrolling for.',
+      metrics: [ { val: '5M+', lbl: 'Views' }, { val: '70%+', lbl: 'Watched Through' }, { val: '$0', lbl: 'Spent on Ads' } ],
+      link: 'https://media.digititup.com', linkText: 'Visit Digititup Media', note: 'media.digititup.com',
       glow: 'rgba(255, 42, 42, 0.28)'
     },
-    academy: {
-      badge: '★ APPLIED AI ACADEMY',
-      badgeColor: '#38bdf8',
-      kpi: '1,000+ Students',
-      title: 'Digititup Academy',
-      desc: 'Practical, cohort-based masterclasses teaching Generative AI, LLM automation workflows, and high-income digital creator skills.',
-      metrics: [
-        { val: '1,000+', lbl: 'Enrolled' },
-        { val: '4.9 / 5', lbl: 'Student Score' },
-        { val: '100%', lbl: 'Practical Labs' }
-      ],
-      link: 'https://academy.pratiktharu.com.np',
-      linkText: 'Visit academy.pratiktharu.com.np',
-      note: 'Cohort AI Masterclasses',
-      glow: 'rgba(56, 189, 248, 0.28)'
-    },
     tech: {
-      badge: '★ ENTERPRISE AI ARCHITECTURE',
-      badgeColor: '#21d800',
-      kpi: '99.9% Uptime',
+      badge: '★ SOFTWARE', badgeColor: '#21d800', kpi: 'Websites & AI',
       title: 'Digititup Tech',
-      desc: 'Full-stack web applications, bespoke business process automation, and autonomous AI agents built with engineering discipline.',
-      metrics: [
-        { val: '99.9%', lbl: 'System Uptime' },
-        { val: '10x', lbl: 'Dev Velocity' },
-        { val: 'Zero', lbl: 'Legacy Bloat' }
-      ],
-      link: '#work-with-us',
-      linkText: 'Build With Tech Solutions',
-      note: 'Enterprise Software & Cloud',
+      desc: 'Websites, apps and AI helpers that save your business time.',
+      metrics: [ { val: 'Web', lbl: 'Sites & Apps' }, { val: 'AI', lbl: 'Automations' }, { val: '24/7', lbl: 'Always On' } ],
+      link: '#work-with-us', linkText: 'Build Something With Us', note: 'Websites · Apps · AI',
       glow: 'rgba(33, 216, 0, 0.28)'
     },
+    academy: {
+      badge: '★ COMING SOON', badgeColor: '#38bdf8', kpi: 'Launching Soon',
+      title: 'Digititup Academy',
+      desc: 'Simple, hands-on courses on AI tools and creator skills. Launching soon.',
+      metrics: [ { val: 'AI', lbl: 'Tools' }, { val: 'YouTube', lbl: 'Growth' }, { val: 'Soon', lbl: 'Launch' } ],
+      link: '#work-with-us', linkText: 'Get Notified', note: 'Coming soon',
+      glow: 'rgba(56, 189, 248, 0.28)'
+    },
     unicorns: {
-      badge: '★ GLOBAL DATA INTELLIGENCE',
-      badgeColor: '#e5c07b',
-      kpi: '1,404 Live Unicorns',
-      title: 'Global Unicorns 3D',
-      desc: 'Interactive 3D WebGL globe mapping every $1B+ tech unicorn worldwide, complete with financial valuation and city-level geocoding.',
-      metrics: [
-        { val: '1,404', lbl: 'Billion $ Techs' },
-        { val: '$7.05T', lbl: 'Total Valued' },
-        { val: '53', lbl: 'Nations Mapped' }
-      ],
-      link: 'unicorns.html',
-      linkText: 'Launch 3D Earth Globe 🌍',
-      note: 'Live CB Insights Telemetry',
+      badge: '★ FREE TOOL', badgeColor: '#e5c07b', kpi: '1,404 Unicorns',
+      title: 'Unicorn Globe',
+      desc: 'Spin a 3D Earth and see every billion-dollar startup in the world.',
+      metrics: [ { val: '1,404', lbl: 'Startups' }, { val: '53', lbl: 'Countries' }, { val: '3D', lbl: 'Interactive' } ],
+      link: 'unicorns.html', linkText: 'Open the 3D Globe 🌍', note: 'Free to explore',
       glow: 'rgba(229, 192, 123, 0.32)'
     }
   };

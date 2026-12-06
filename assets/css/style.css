@@ -1,7 +1,7 @@
 /* ==========================================================================
    Digititup Agency Pvt. Ltd. - Design System & Stylesheet
    Primary Color: #018d2e (Emerald Green)
-   Primary Font: Apple Garamond ("Apple Garamond", "EB Garamond", serif)
+   Fonts: Plus Jakarta Sans (headings/body) + Instrument Serif (italic accents) — matches media.digititup.com
    ========================================================================== */
 
 :root {
@@ -28,7 +28,7 @@
   --border-emerald-glow: rgba(1, 141, 46, 0.6);
 
   /* Typography */
-  --font-serif: "Apple Garamond", "EB Garamond", "Cormorant Garamond", Garamond, Georgia, serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: "JetBrains Mono", SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
@@ -46,9 +46,9 @@
   --shadow-glow-strong: 0 0 60px rgba(1, 141, 46, 0.4);
 
   /* Section Spacing & Layout Rhythm */
-  --section-spacing: clamp(80px, 8.5vw, 128px);
-  --section-header-mb: clamp(38px, 4.5vw, 56px);
-  --card-gap: 28px;
+  --section-spacing: clamp(48px, 5vw, 72px);
+  --section-header-mb: clamp(24px, 3vw, 36px);
+  --card-gap: 18px;
 
   /* Layout */
   --max-width: 1240px;
@@ -195,10 +195,10 @@ body {
 
 /* Typography Defaults */
 h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-serif);
-  font-weight: 500;
+  font-family: var(--font-sans);
+  font-weight: 700;
   line-height: 1.15;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.025em;
   color: #ffffff;
 }
 
@@ -3820,4 +3820,78 @@ footer.site-footer::before {
   .founder-grid {
     grid-template-columns: 1fr !important;
   }
+}
+
+/* ===== Simplified hero (plain-language, media.digititup.com type) ===== */
+.hero-vip-headline {
+  font-family: var(--font-sans);
+  font-weight: 800;
+  font-size: clamp(36px, 4.4vw, 62px);
+  line-height: 1.05;
+  hyphens: none;
+  -webkit-hyphens: none;
+  overflow-wrap: normal;
+  word-break: normal;
+  letter-spacing: -0.035em;
+}
+.hero-vip-headline .serif-italic-vip {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1.12em;
+  letter-spacing: -0.01em;
+}
+.hero-simple-sub {
+  margin: 0 0 32px;
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 520px;
+  color: var(--ink-2);
+}
+.hero-simple-sub strong { color: #fff; font-weight: 600; }
+.hero-vip-stats { margin-top: 14px; }
+.hero-vip-sec .float-badge-2 { bottom: -34px; left: auto; right: 24px; }
+@media (max-width: 1040px) {
+  .hero-vip-sec .hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero-vip-sec .hero-copy, .hero-vip-sec .hero-visual { min-width: 0; }
+  .hero-vip-sec .hero-vip-pill { max-width: 100%; }
+}
+
+/* ===== Header width = content width ===== */
+header.site-header { padding: 0 24px; }
+.site-header .wrap,
+.site-header .container { max-width: calc(var(--max-width) - 48px); }
+@media (max-width: 640px) {
+  header.site-header { padding: 0 18px; }
+}
+
+/* ===== "Coming Soon" tag ===== */
+.soon-tag {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  vertical-align: middle;
+  color: #fbbf24;
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  line-height: 1.4;
+}
+.venture-link-btn[aria-disabled="true"] { opacity: 0.6; cursor: default; }
+
+/* ===== Compact layout ===== */
+.hero-vip-sec { padding-top: calc(var(--header-height) + 44px); padding-bottom: 48px; }
+.hero-copy { gap: 16px; }
+.venture-card { padding: 26px; }
+.vip-section-card { padding: 30px 28px; }
+.vip-card { padding: 32px 28px; }
+@media (max-width: 640px) {
+  .section { padding: 40px 0; }
+  .venture-card, .vip-section-card, .vip-card { padding: 22px 18px !important; }
 }
